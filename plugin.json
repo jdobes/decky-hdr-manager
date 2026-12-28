@@ -1,0 +1,11 @@
+{
+  "name": "HDR Manager",
+  "author": "Jan Dobes",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["hdr", "display"],
+    "description": "Remembers HDR on/off per game on external HDR displays.",
+    "image": "https://opengraph.githubassets.com/1/jdobes/decky-hdr-manager"
+  }
+}

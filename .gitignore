@@ -1,0 +1,9 @@
+node_modules/
+.pnpm-store/
+dist/
+out/
+coverage/
+__pycache__/
+*.log
+.DS_Store
+.vscode/settings.json
