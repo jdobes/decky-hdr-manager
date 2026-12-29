@@ -16,6 +16,12 @@
       "automergeType": "pr"
     },
     {
+      "description": "Digest updates have no timestamp in the stability-days check; age is still enforced before the PR is created. Remove once renovatebot/renovate#45236 is fixed",
+      "matchCategories": ["ci"],
+      "matchUpdateTypes": ["pinDigest", "digest"],
+      "minimumReleaseAgeBehaviour": "timestamp-optional"
+    },
+    {
       "matchManagers": ["npm"],
       "groupName": "pnpm dependencies",
       "groupSlug": "pnpm",
