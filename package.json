@@ -1,6 +1,6 @@
 {
   "name": "decky-hdr-manager",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Per-game HDR settings for SteamOS Game Mode on external HDR displays",
   "type": "module",
   "packageManager": "pnpm@12.31.0",
