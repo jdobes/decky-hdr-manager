@@ -1,0 +1,33 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "minimumReleaseAge": "3 days",
+  "toolSettings": {
+    "minimumReleaseAgeExcludeSecurityUpdates": true
+  },
+  "packageRules": [
+    {
+      "matchCategories": ["ci"],
+      "groupName": "references",
+      "groupSlug": "references",
+      "pinDigests": true,
+      "automerge": true,
+      "automergeStrategy": "rebase",
+      "automergeType": "pr"
+    },
+    {
+      "matchManagers": ["npm"],
+      "groupName": "pnpm dependencies",
+      "groupSlug": "pnpm",
+      "automerge": true,
+      "automergeStrategy": "rebase",
+      "automergeType": "pr"
+    },
+    {
+      "description": "@decky/rollup is built on rollup 4 and TypeScript 5; pnpm majors are manual",
+      "matchPackageNames": ["rollup", "@rollup/rollup-linux-x64-musl", "typescript", "pnpm"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
+    }
+  ]
+}

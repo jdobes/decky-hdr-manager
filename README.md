@@ -41,7 +41,7 @@ writes with timestamps; include it when reporting a problem.
 
 ## Development
 
-Needs Node 26 and pnpm 9 (`npx pnpm@9` works without installing it).
+Needs Node 26 and pnpm 12 (`npx pnpm@12` works without installing it).
 
 ```bash
 pnpm install
